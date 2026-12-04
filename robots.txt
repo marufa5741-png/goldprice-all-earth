@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gold-price-today-liard.vercel.app/sitemap.xml
