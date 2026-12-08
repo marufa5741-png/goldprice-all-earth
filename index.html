@@ -68,5 +68,5 @@ async function loadLive(){try{let r=await fetch('https://data-asg.goldprice.org/
 loadLive();setInterval(loadLive,3600000);
 let deferred=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;});
 function installApp(){if(deferred){deferred.prompt();deferred.userChoice.then(c=>{if(c.outcome==='accepted'){alert('Installed Successfully - Check Home Screen')}})}else{alert('On Phone: Chrome Menu (3 dots) > Add to Home Screen / Install App - One Tap - App will appear on Home Screen like PocketSalary')}} 
-if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}<script src="gold-live.js"></script>
 </script></body></html>
